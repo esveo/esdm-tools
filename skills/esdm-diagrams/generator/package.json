@@ -1,0 +1,16 @@
+{
+  "name": "esdm-diagrams",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministically generate Mermaid diagrams from an ESDM model.",
+  "bin": {
+    "esdm-diagrams": "generate.js"
+  },
+  "scripts": {
+    "generate": "node generate.js"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
