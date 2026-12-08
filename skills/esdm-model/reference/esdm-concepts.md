@@ -1,3 +1,5 @@
+> Source: adapted from the ESDM documentation at <https://www.esdm.io/>. © the native web GmbH, MIT License; see [LICENSE-esdm.md](LICENSE-esdm.md).
+
 # ESDM concepts & conventions (quick reference)
 
 **ESDM (Event-Sourced Domain Modeling)** is a CLI tool and YAML modeling

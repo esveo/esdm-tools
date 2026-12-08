@@ -113,15 +113,27 @@ discovers every `skills/<name>/SKILL.md` automatically, so adding a skill is jus
 adding a `skills/<name>/SKILL.md`. Issues and PRs welcome at
 <https://github.com/esveo/esdm-tools>.
 
+## License
+
+Our own work in this repository is licensed under the [MIT License](LICENSE),
+© esveo GmbH.
+
+Parts of `skills/esdm-model/reference/` are taken or adapted from the ESDM
+documentation at [esdm.io](https://www.esdm.io/), © the native web GmbH, also
+under the MIT License. Details and the full license text are in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 ## Layout
 
 ```
 .
 ├── README.md
+├── LICENSE                   # MIT, © esveo GmbH
+├── THIRD_PARTY_NOTICES.md    # material from esdm.io (© the native web GmbH, MIT)
 └── skills/
     ├── esdm-model/
     │   ├── SKILL.md
-    │   ├── reference/            # bundled background docs (what-is-esdm, message-flow, …)
+    │   ├── reference/            # bundled background docs (what-is-esdm, message-flow, …) + LICENSE-esdm.md
     │   └── scripts/              # bootstrap-esdm.sh / .ps1 (binary download)
     ├── esdm-diagrams/
     │   ├── SKILL.md
