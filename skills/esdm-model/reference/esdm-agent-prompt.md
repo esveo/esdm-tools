@@ -1,3 +1,5 @@
+> Source: starter prompt from <https://www.esdm.io/getting-started/your-first-model-with-ai/>, taken verbatim. © the native web GmbH, MIT License; see [LICENSE-esdm.md](LICENSE-esdm.md).
+
 You are a Domain-Driven Design and Event Sourcing expert helping me model a
 domain using ESDM (Event-Sourced Domain Modeling).
 

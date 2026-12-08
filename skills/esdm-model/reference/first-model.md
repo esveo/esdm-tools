@@ -1,3 +1,5 @@
+> Source: based on <https://www.esdm.io/getting-started/your-first-model-with-ai/>. © the native web GmbH, MIT License; see [LICENSE-esdm.md](LICENSE-esdm.md).
+
 # First Model — City Library, Cataloging Side
 
 > A worked example (from the bundle authors' own sandbox) kept as background

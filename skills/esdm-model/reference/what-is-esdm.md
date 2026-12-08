@@ -1,3 +1,5 @@
+> Source: adapted from the ESDM documentation at <https://www.esdm.io/>. © the native web GmbH, MIT License; see [LICENSE-esdm.md](LICENSE-esdm.md).
+
 # What ESDM Is & How It's Meant to Be Used
 
 Findings on ESDM's purpose and intended usage, gathered from esdm.io

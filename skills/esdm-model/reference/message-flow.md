@@ -1,3 +1,5 @@
+> Source: adapted from the ESDM documentation at <https://www.esdm.io/>. © the native web GmbH, MIT License; see [LICENSE-esdm.md](LICENSE-esdm.md).
+
 # Message Flow — Events & Commands
 
 How the ESDM building blocks pass messages to each other. Two message kinds
